@@ -1,0 +1,164 @@
+{
+  "base_conocimiento": [
+    {
+      "tema": "Señales de tránsito",
+      "entradas": [
+        {
+          "subtema": "Señales preventivas",
+          "patrones": [
+            "¿Qué significan las señales amarillas?",
+            "¿Para qué sirven las señales preventivas?",
+            "¿Qué indican las señales de advertencia en carretera?",
+            "¿Por qué hay señales en color amarillo en la vía?"
+          ],
+          "respuesta": "Las señales preventivas advierten sobre posibles riesgos en la vía, como curvas, intersecciones u obras. En Costa Rica suelen ser amarillas con símbolos negros y su función es que el conductor tome precauciones."
+        },
+        {
+          "subtema": "Señales reglamentarias",
+          "patrones": [
+            "¿Qué son las señales obligatorias?",
+            "¿Qué indican las señales reglamentarias?",
+            "¿Cuáles señales debo obedecer siempre?",
+            "¿Qué pasa si no respeto una señal de alto?"
+          ],
+          "respuesta": "Las señales reglamentarias establecen normas obligatorias como alto, ceda el paso o límites de velocidad. No respetarlas puede causar multas y accidentes."
+        },
+        {
+          "subtema": "Señales informativas",
+          "patrones": [
+            "¿Qué indican las señales azules?",
+            "¿Para qué sirven las señales informativas?",
+            "¿Qué información dan las señales de tránsito?",
+            "¿Cómo encuentro servicios en carretera?"
+          ],
+          "respuesta": "Las señales informativas brindan orientación sobre servicios y destinos como hospitales o gasolineras. Ayudan al conductor a ubicarse y viajar con mayor seguridad."
+        }
+      ]
+    },
+    {
+      "tema": "Prioridad de paso",
+      "entradas": [
+        {
+          "subtema": "Intersecciones",
+          "patrones": [
+            "¿Quién tiene prioridad en una esquina?",
+            "¿Quién pasa primero en una intersección?",
+            "¿Cómo funciona el derecho de paso?",
+            "¿Qué hago si no hay señal de alto?"
+          ],
+          "respuesta": "En intersecciones sin señalización en Costa Rica, tiene prioridad el vehículo que viene por la derecha. Siempre se debe reducir la velocidad y verificar que sea seguro avanzar."
+        },
+        {
+          "subtema": "Peatones",
+          "patrones": [
+            "¿Los peatones tienen prioridad?",
+            "¿Debo detenerme por un peatón?",
+            "¿Qué pasa en un paso peatonal?",
+            "¿Quién tiene el derecho de paso en un cruce?"
+          ],
+          "respuesta": "Los peatones tienen prioridad, especialmente en pasos peatonales. El conductor debe detenerse completamente para permitirles cruzar de forma segura."
+        }
+      ]
+    },
+    {
+      "tema": "Normas de circulación",
+      "entradas": [
+        {
+          "subtema": "Uso de carriles",
+          "patrones": [
+            "¿Por qué carril debo manejar?",
+            "¿Cómo se usan los carriles?",
+            "¿Puedo cambiar de carril en cualquier momento?",
+            "¿Qué reglas hay para los carriles?"
+          ],
+          "respuesta": "Se debe circular por el carril derecho y usar el izquierdo para adelantar. Los cambios de carril deben hacerse con señalización y cuando sea seguro."
+        },
+        {
+          "subtema": "Uso de luces",
+          "patrones": [
+            "¿Cuándo debo usar las luces?",
+            "¿Es obligatorio usar luces de noche?",
+            "¿Qué luces usar en lluvia?",
+            "¿Para qué sirven las luces del carro?"
+          ],
+          "respuesta": "Las luces deben usarse de noche o en condiciones de baja visibilidad como lluvia o neblina. Permiten ver y ser visto por otros conductores."
+        }
+      ]
+    },
+    {
+      "tema": "Límites de velocidad",
+      "entradas": [
+        {
+          "subtema": "Zonas urbanas",
+          "patrones": [
+            "¿Cuál es el límite de velocidad en ciudad?",
+            "¿A qué velocidad debo manejar en zonas urbanas?",
+            "¿Cuál es la velocidad máxima en calles?",
+            "¿Cuánto es lo permitido en ciudad?"
+          ],
+          "respuesta": "En zonas urbanas de Costa Rica, el límite suele estar entre 40 y 60 km/h según la señalización. Respetarlo reduce el riesgo de accidentes."
+        },
+        {
+          "subtema": "Zonas escolares",
+          "patrones": [
+            "¿Cuál es la velocidad en escuelas?",
+            "¿A qué velocidad debo pasar por una escuela?",
+            "¿Hay límites cerca de colegios?",
+            "¿Qué velocidad es segura en zonas escolares?"
+          ],
+          "respuesta": "En zonas escolares el límite suele ser de 25 km/h. Es importante reducir la velocidad y estar atento a niños cruzando."
+        }
+      ]
+    },
+    {
+      "tema": "Conducción defensiva",
+      "entradas": [
+        {
+          "subtema": "Distancia de seguridad",
+          "patrones": [
+            "¿Qué distancia debo mantener?",
+            "¿Cómo evitar choques por alcance?",
+            "¿Cuál es la distancia segura?",
+            "¿Por qué no debo ir pegado a otro carro?"
+          ],
+          "respuesta": "Se recomienda mantener al menos 2 segundos de distancia con el vehículo de adelante para poder reaccionar ante frenadas inesperadas."
+        },
+        {
+          "subtema": "Anticipación",
+          "patrones": [
+            "¿Qué es conducción defensiva?",
+            "¿Cómo anticiparse al manejar?",
+            "¿Cómo evitar accidentes?",
+            "¿Qué significa manejar de forma preventiva?"
+          ],
+          "respuesta": "La conducción defensiva consiste en anticiparse a posibles peligros, como errores de otros conductores o condiciones de la vía, para evitar accidentes."
+        }
+      ]
+    },
+    {
+      "tema": "Seguridad vial",
+      "entradas": [
+        {
+          "subtema": "Uso del cinturón",
+          "patrones": [
+            "¿Es obligatorio usar cinturón?",
+            "¿Por qué usar cinturón?",
+            "¿Qué pasa si no uso cinturón?",
+            "¿El cinturón salva vidas?"
+          ],
+          "respuesta": "El uso del cinturón es obligatorio en Costa Rica y reduce significativamente el riesgo de lesiones graves o muerte en caso de accidente."
+        },
+        {
+          "subtema": "Uso del celular",
+          "patrones": [
+            "¿Puedo usar el celular manejando?",
+            "¿Es ilegal usar el teléfono al conducir?",
+            "¿Qué pasa si uso el celular?",
+            "¿Por qué es peligroso usar el celular?"
+          ],
+          "respuesta": "El uso del celular al conducir está prohibido porque distrae al conductor y aumenta el riesgo de accidentes. Se recomienda evitar su uso o utilizar manos libres solo si es necesario."
+        }
+      ]
+    }
+  ]
+}
